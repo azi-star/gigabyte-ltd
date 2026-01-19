@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Gigabyte Ltd Oryantasyon Rehberi</title>
+
+<style>
+:root{
+  --emerald:#1abc9c;
+  --emerald-dark:#148f77;
+  --anthracite:#1e1e1e;
+  --dark:#121212;
+  --text:#eaeaea;
+}
+
+/* GENEL */
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Segoe UI,Arial,sans-serif;
+  background:
+    repeating-linear-gradient(
+      135deg,
+      #181818 0px,
+      #181818 2px,
+      #151515 2px,
+      #151515 6px
+    );
+  color:var(--text);
+  height:100vh;
+  overflow:hidden;
+}
+
+/* ÜST MENÜ */
+nav{
+  display:flex;
+  gap:10px;
+  padding:14px;
+  background:var(--anthracite);
+  box-shadow:0 3px 10px rgba(0,0,0,.6);
+}
+
+nav button{
+  background:linear-gradient(145deg,#2a2a2a,#151515);
+  color:var(--text);
+  border:1px solid rgba(26,188,156,.4);
+  padding:8px 14px;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:13px;
+  white-space:nowrap;
+  transition:.3s;
+  box-shadow:0 4px 8px rgba(0,0,0,.5);
+}
+
+nav button:hover{
+  background:linear-gradient(145deg,var(--emerald),var(--emerald-dark));
+  color:#000;
+  transform:translateY(-2px);
+}
+
+nav button.active-btn{
+  background:linear-gradient(145deg,var(--emerald),var(--emerald-dark));
+  color:#000;
+  box-shadow:0 0 15px rgba(26,188,156,.6);
+}
+
+/* SAHNE */
+#stage{
+  position:relative;
+  height:calc(100vh - 64px);
+  overflow:hidden;
+}
+
+/* BÖLÜMLER */
+.section{
+  position:absolute;
+  inset:0;
+  padding:40px;
+  overflow-y:auto;
+  opacity:0;
+  transform:translateX(60px);
+  transition:.5s ease;
+  pointer-events:none;
+}
+
+.section.active{
+  opacity:1;
+  transform:translateX(0);
+  pointer-events:auto;
+}
+
+.section.exit{
+  opacity:0;
+  transform:translateX(-60px);
+}
+
+/* KART */
+.card{
+  max-width:1000px;
+  margin:auto;
+  background:rgba(30,30,30,.85);
+  border:1px solid rgba(26,188,156,.3);
+  border-radius:16px;
+  padding:30px;
+  box-shadow:0 0 25px rgba(0,0,0,.7);
+}
+
+h1,h2{
+  color:var(--emerald);
+  margin-bottom:15px;
+}
+
+h3{
+  margin-top:20px;
+  color:#9be7d5;
+}
+
+p,li{
+  line-height:1.6;
+  margin-bottom:8px;
+}
+
+ul{padding-left:20px}
+
+img{
+  max-width:100%;
+  border-radius:12px;
+  margin-top:20px;
+  border:1px solid rgba(26,188,156,.4);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <button onclick="showSection(0)">Giriş</button>
+  <button onclick="showSection(1)">Kurumsal Yaklaşım</button>
+  <button onclick="showSection(2)">Genel Bilgiler</button>
+  <button onclick="showSection(3)">Organizasyon</button>
+  <button onclick="showSection(4)">Kurumsal Yapı</button>
+  <button onclick="showSection(5)">Müşteri İletişimi</button>
+  <button onclick="showSection(6)">İletişim Kuralları</button>
+  <button onclick="showSection(7)">Yazılım Araçları</button>
+  <button onclick="showSection(8)">Operasyonel İş Akışı</button>
+  <button onclick="showSection(9)">Önceliklendirme</button>
+  <button onclick="showSection(10)">Depo Yönetimi</button>
+  <button onclick="showSection(11)">İletişim Bilgileri</button>
+</nav>
+
+<div id="stage">
+
+<section class="section active">
+  <div class="card">
+    <h1>Giriş – Hoş Geldiniz</h1>
+    <p>Bu oryantasyon rehberi, Gigabyte Ltd bünyesinde göreve başlayan çalışanların şirket kültürüne uyum sağlaması, işleyişi tanıması ve görevlerini etkin şekilde yerine getirebilmesi amacıyla hazırlanmıştır. Rehber, şirket içi düzeni, çalışma prensiplerini ve temel süreçleri kapsamaktadır.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Kurumsal Yaklaşımımız</h2>
+    <h3>Vizyonumuz</h3>
+    <p>Müşterilerimizin gelişimine katkı sağlayan, kaliteli ürün ve çözümler sunan; yenilikçi, öğrenen ve öğreten bir şirket olmak. Kuzey Kıbrıs, Türkiye ve global pazarlarda sürdürülebilir büyümeyi hedeflemek.</p>
+    <h3>Misyonumuz</h3>
+    <p>Bilişim dünyasındaki hızlı değişimleri yakından takip ederek, müşterilerimizin ihtiyaçlarına uygun kurumsal çözümler üretmek. Disiplinli, sistemli ve titiz bir çalışma anlayışıyla güvenilir hizmet sunmak.</p>
+   <h3>Misyonumuz</h3>
+<p>• Ekip çalışması ve kaliteli hizmet anlayışıyla, dürüstlük ve güven temelinde kararlı ve mesai gözetmeksizin, rakiplerimizi kötülemeden onlardan daha iyi olmak için çalışmak.</p>
+<p>• Müşterilerimizle paylaşarak onlara artı değerler katabilmek için her işi yapar olmaktan çok uzmanlık alanları yaratmak, yapıcı, yaratıcı ve yenilikçi düşüncelere saygı duymak.</p>
+<p>• Bilgiyi, teknolojiyi ve yeni sistemleri önemseyip, topluma, doğaya ve ülkeye saygı duyarak, savaş yerine barışa, şiddet yerine sevgiye inanarak mücadele etmek.</p>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Genel Bilgiler – Ofis Hayatı</h2>
+    <h3>Sosyal Haklar</h3>
+    <ul>
+      <li>Çalışanlara sosyal haklar sağlanır.</li>
+      <li>Bazı pozisyonlar için yemek ve yol desteği uygulanabilir.</li>
+      <li>Şirket görevi kapsamında yapılan dış görevlerde yemek giderleri şirket tarafından karşılanır.</li>
+    </ul>
+
+<h3>Ofis İmkanları</h3>
+    <ul>
+      <li>Ofiste çay, kahve ve su ücretsiz olarak sunulmaktadır.</li>
+      <li>Mutfakta ocak ve mikrodalga fırın bulunmaktadır.</li>
+      <li>Ofis çevresinde yemek alternatifleri ve otopark imkanı mevcuttur.</li>
+      <li>Kartlı giriş sistemi kısmen aktiftir.</li>
+      <li>Sigara kullanımı binanın önünde belirlenen alanda yapılmaktadır.</li>
+    </ul>
+
+
+<h3>Çalışma Düzeni ve İşleyiş</h3>
+    <ul>
+      <li>Günlük işler bir gün önceden planlanır.</li>
+      <li>Görev dağılımı koordinatör tarafından yapılır.</li>
+      <li>Yeni çalışanlara görevler toplantı aracılığıyla aktarılır.</li>
+      <li>Personel toplantıları ayda bir kez düzenlenir.</li>
+      <li>Evraklar dijital ve fiziksel ortamda arşivlenir.</li>
+      <li>Sık kullanılan işlemler için standart şablonlar kullanılır.</li>
+      <li>İletişim araçları; telefon, e-posta ve WhatsApp'tır.</li>
+      <li>Şirkete ait yazılımlara kişisel kullanıcı adı ve şifre ile giriş yapılır.</li>
+    </ul>
+
+<h3>Etik Kurallar</h3>
+    <ul>
+      <li>Şirket içinde saygılı, dürüst ve profesyonel iletişim esastır.</li>
+      <li>Gizlilik ilkesine uyulması zorunludur.</li>
+      <li>Ortak alanların temiz ve düzenli kullanılması beklenir.</li>
+      <li>Yeni başlayan çalışanlara destek olması kurumsal bir sorumluluktur.</li>
+      <li>Kıyafet serbesttir ancak iş ortamına uygun olmalıdır.</li>
+    </ul>
+
+<h3>Çalışma Saatleri ve Personel Sorumlulukları</h3>
+    <ul>
+      <li>Çalışma saatlerine eksiksiz uyum beklenir.</li>
+      <li>Görev saatleri dışında şirket bilgileri izinsiz paylaşılmaz.</li>
+      <li>Ehliyeti bulunan ve şirket aracı kullanan personel, araç kullanımı talimatlarına uymak zorundadır.</li>
+      <li>Trafik kurallarına uyulmaması sonucu oluşan cezalar kişisel sorumluluktadır.</li>
+      <li>Şirket araçları yalnızca görev amacıyla kullanılır.</li>
+    </ul>
+ </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Organizasyon ve Görev Tanımları - Departmanlar</h2>
+    <ul>
+      <li>Ofis : İdari ve günlük işleyişten sorumludur.</li>
+      <li>Satış : Müşteri ilişkileri ve satış süreçlerini yürütür.</li>
+      <li>Sistem Destek : Uzaktan teknik destek sağlar.</li>
+      <li>Yazılım : Ürün ve hizmet geliştirme süreçlerini yürütür.</li>
+      <li>Teknik Servis : Saha uygulamaları ve teknik destek sağlar.</li>
+      <li>Koordinasyon : Departmanlar arası iş akışını düzenler.</li>
+      <li>Muhasebe : Finansal süreçleri yönetir.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Kurumsal Yapı</h2>
+    <img src="organizasyon şeması.jpeg" alt="Organizasyon Şeması">
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Müşteri İletişimi ve Destek - Müşteri Çağrı Kanalları</h2>
+    <p>Telefon, e-posta, WhatsApp ve sosyal medya üzerinden destek verilir.</p>
+      <li>Telefon : +90 392 444 22 98</li>
+      <li>Email : satis@gigabyte.com</li>
+      <li>WhatsApp : Mesajlar ile destek verilir</li>
+      <li>Sosyal Medya : Instagram, Facebook, LinkedIn üzerinden iletişim sağlanabilir.</li>
+<br>
+      <p style="text-align: center;">"Müşteriyle kurulan her iletişim, şirketimizin kalitesini yansıtır."</p>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>İletişim Kuralları - Telefon Adabı</h2>
+    <li>Telefon en fazla 2 kez çaldığında yanıtlanmalıdır.</li>
+    <li>Üçüncü çalma durumunda en yakındaki kişi destek olmalıdır.</li>
+    <li>Görüşmeye hazırlıklı olunmalıdır; bu verimliliği artırır.</li>
+    <li>Kendiniz ve şirketiniz tanıtarak başlanmalıdır.</li>
+    <li>Görüşmeye başlamadan önce karşı tarafın müsait olup olmadığı sorulmalıdır.</li>
+    <li>Ses tonu ve oturuş konuşmaya yansır; sakin olunmalıdır.</li>
+    <li>"Lütfen" ve "Teşekkür ederim" ifadeleri sıkça kullanılmalıdır.</li>
+    <li>Başka çağrıları bekletirken dikkatli olunmalıdır, mümkünse kısa tutulmalıdır.</li>
+    <li>Bekletme veya yönlendirmede taraflar bilgilendirilmelidir.</li>
+    <li>Özel bilgilerin gizliliğine özen gösterilmelidir, uygun ortamda konuşulmalıdır.</li>
+    <li>Yanlış numara çevrildiğinde nazikçe özür dilenmelidir.</li>
+    <li>Telefonu kapatırken usule uygun davranılmalıdır.</li>
+    <li>Müşterinin talebi netleştirdikten sonra vedalaşılmalıdır.</li>
+    <li>Çok erken veya geç aramalardan kaçınılmalıdır.</li>
+    <li>Telefon ve santral gereksiz yere meşgul edilmemelidir.</li>
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Kullanılan Yazılım Araçları</h2>
+    <ul>
+
+<h3>Softwaremen Suit </h3>
+<br>
+<li>	StockMan</li>
+<li>	FinanceMan</li>
+<li>	AccountMan</li>
+<li>	ServiceMan</li>
+<li>	ProductMan</li>
+<li>	BarcodeMan</li>
+<li>	WageMan</li>
+<br>
+<h3>Günlük İşleyişte Kullanılan Yazılımlar </h3>
+<br>
+<li>	SoftwareMan suit : Tüm işletme süreçlerini kapsayan merkez yazılımdır.</li>
+<li>	Calldesk : Çağrı merkezi ve müşteri iletişim sistemidir.</li>
+<li>	Onlyoffice : Şirket portalıdır.</li>
+
+          </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Operasyonel İş Akışı</h2>
+    <h3>1. TAHSİLAT İŞLEMLERİ</h3>
+<ul>
+    <li>Yeni cari kartlar açılır, vade günleri belirlenir (yeni müşteriler için 30 gün).</li>
+    <li>Haftalık tahsilat raporu alınır; vadesi dolan müşteriler 2 kez aranır.</li>
+    <li>Tahsilat sağlanmazsa ilgili sorumluya raporlanır ve direktif doğrultusunda işlem yapılır.</li>
+</ul>
+
+<h3>2. TESLİM FİŞLERİ VE FATURALAMA</h3>
+<ul>
+    <li>Teslim fişleri her hafta kontrol edilir.</li>
+    <li>Proje teslim fişleri (PRJ) ile stok/fatura fişleri (SÇF/SF) ayrılır.</li>
+    <li>Stok çıkışı veya fatura olarak sisteme işlenir.</li>
+</ul>
+
+<h3>3. SATIŞ VE MÜŞTERİ GRUPLARI</h3>
+<ul>
+    <li>Müşteriler A, B, C olarak sınıflandırılır:
+        <ul>
+            <li>A: Bakım anlaşmalı, kredili.</li>
+            <li>B: Bakım anlaşmasız, kredili olabilir.</li>
+            <li>C: Peşin çalışılır.</li>
+        </ul>
+    </li>
+    <li>Gerektiğinde sorumludan onay alınarak satış gerçekleştirilir.</li>
+</ul>
+
+<h3>4. İTHALAT VE ALIŞ FATURALARI</h3>
+<ul>
+    <li>Faturalar doğru KDV oranlarıyla sisteme işlenir.</li>
+    <li>Ürün seri numaraları takip edilir.</li>
+    <li>Gümrük ve ek gider faturaları ayrı ayrı kaydedilir.</li>
+</ul>
+
+<h3>5. BARKOD724 SÜRECİ</h3>
+<ul>
+    <li>Yeni müşteri ve ürün kaydı yapılır.</li>
+    <li>Kredi ekleme, firma bilgileri ve ürün isim güncellemeleri kısa adımlarla tamamlanır.</li>
+    <li>Barkod cihazları ve program üzerinden aktif hale getirilir.</li>
+</ul>
+
+<h3>6. DİĞER İŞLEM SÜREÇLERİ</h3>
+<ul>
+    <li>Bayi siparişleri ve faturalama.</li>
+    <li>Günlük kasa teslimatı ve muhasebe işlemleri.</li>
+    <li>Yazarkasa mali süreçleri.</li>
+    <li>Ödemelerin hazırlanması.</li>
+    <li>Günlük, haftalık ve aylık kontrol ve raporlamalar.</li>
+    <li>Stok ve depo takibi, sayım ve seri numarası girişleri.</li>
+    <li>Yeni ürün ve cari kart açılışları.</li>
+</ul>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Önceliklendirme ve Planlama</h2>
+    
+
+<ul>
+    <li>Direktör veya satış sorumlusunun acil işleri</li>
+    <li>Yıllık bakım anlaşması olan müşteriler ve yeni projeler</li>
+    <li>Yıllık bakım anlaşması olmasa da yeni müşteriler / projeler</li>
+    <li>Yıllık bakım anlaşması olan mevcut müşteriler 
+        (aciliyet ve iş büyüklüğüne göre)</li>
+    <li>Yıllık bakım anlaşması olmasa da işi tamamen duracak olan müşteriler</li>
+    <li>Sürekli çalışılan, ödemesi sorunsuz müşteriler</li>
+    <li>Yıllık bakım anlaşması olan, ödemede güçlük yaşayan müşteriler</li>
+    <li>Yıllık bakım anlaşması olmayan, ödemede güçlük yaşayan müşteriler</li>
+</ul>
+<br>
+<ul>
+    <h3>Aciliyet Belirleme Kriterleri</h3><br>
+        <ul>
+            <li>İşin tamamlanmaması durumunda müşteri / proje sürecinin durması</li>
+            <li>Müşteri ile sözleşme durumu</li>
+            <li>Ödeme durumu</li>
+        </ul>
+    </li>
+</ul>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Depo Yönetimi ve Süreçler</h2>
+   <h3>Depo Transfer Süreci</h3>
+<ul>
+    <li>Ürünler malzeme deposundan merkez depoya çıkarılırken depo sorumlusu onayıyla hareket eder.</li>
+    <li>Depo anahtarı yalnızca yetkili kişi tarafından kullanılır; ürünlerin alınma tarihi ve sorumlusu kayıt altına alınır.</li>
+    <li>Depo transfer fişi düzenlenir ve hem teslim eden hem de teslim alan kişiler tarafından imzalanır.</li>
+</ul>
+
+<h3>Ürün Depolarının İşleyişi</h3>
+
+<h4>Malzeme Deposu</h4>
+<ul>
+    <li>Seri numarası ve barkod kontrolleri yapılır.</li>
+    <li>Ürün merkez depoya aktarılır ve müşteriye faturalandırılır.</li>
+</ul>
+
+<h4>Yedek Parça Deposu</h4>
+<ul>
+    <li>Ürünün hangi işlem veya müşteri için kullanılacağı ön büroya bildirilir.</li>
+</ul>
+
+<h4>Ar-Ge ve Test Ürünleri</h4>
+<ul>
+    <li>Teknik servis için kullanılacak cihazlar transfer fişi ile merkez depoya çıkarılır.</li>
+    <li>İlgili personel ve işlem not edilir.</li>
+</ul>
+
+<h4>İç Piyasa ve Satış Ürünleri</h4>
+<ul>
+    <li>Malzeme talep formu ve direktör onayı ile temin edilir.</li>
+    <li>Stok ve faturalandırma işlemleri gerçekleştirilir.</li>
+</ul>
+
+<h4>Dış Piyasa ve Satış Ürünleri (Türkiye ve 3. Ülkeler)</h4>
+<ul>
+    <li>Teslim edilen ürünler kontrol edilir.</li>
+    <li>Maliyet, satış fiyatı ve stok kartları belirlenir.</li>
+    <li>Barkod eklenir ve ambalaj üzerine kaydedilir.</li>
+</ul>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>İletişim ve Ulaşım Bilgileri</h2>
+    <h3>İletişim Bilgileri</h3>
+<ul>
+    <li><b>Adres:</b> Fener Sokak No:2, Kızılbaş, Lefkoşa – KKTC</li>
+    <li><b>Telefon:</b> <a href="tel:+903924442298">+90 392 444 22 98</a></li>
+    <li><b>E-Posta:</b> <a href="mailto:satis@gigabyteltd.com">satis@gigabyteltd.com</a></li>
+    <li><b>Web:</b> <a href="https://www.gigabyteltd.com" target="_blank">www.gigabyteltd.com</a></li>
+    <li><b>Sosyal Medya:</b> @gigabyte.ltd</li>
+</ul>
+  </div>
+</section>
+
+</div>
+
+<script>
+let current = 0;
+const sections = document.querySelectorAll('.section');
+const buttons = document.querySelectorAll('nav button');
+buttons[0].classList.add('active-btn');
+
+function showSection(i){
+  if(i===current) return;
+  sections[current].classList.remove('active');
+  sections[current].classList.add('exit');
+  buttons[current].classList.remove('active-btn');
+
+  sections[i].classList.remove('exit');
+  sections[i].classList.add('active');
+  buttons[i].classList.add('active-btn');
+  current=i;
+}
+</script>
+
+</body>
+</html>
